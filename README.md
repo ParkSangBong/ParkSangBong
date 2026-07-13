@@ -4,11 +4,14 @@
 주로 Node.js와 Java(Spring Boot)로 백엔드를, React와 Next.js로 프론트엔드를 다룹니다.
 
 ## 프로젝트
-**my-shop** — Next.js 기반 풀스택 커머스 서비스 (결제 연동, 관리자 페이지, AI 챗봇)  
+**quitelog** — Next.js + Spring Boot 기반 개발 블로그. 프론트는 Vercel, 백엔드는 자체 서버(Docker)에 직접 배포·운영합니다.
+https://quitelog.com
+
+**my-shop** — Next.js 기반 풀스택 커머스 서비스 (결제 연동, 관리자 페이지, AI 챗봇)
 데모: https://my-shop-ochre-nine.vercel.app
 
 **drawing-project** — 손그림을 CAD 도면으로 변환하는 프로젝트
-
+https://draw.quitelog.com
 
 <p align="center">
 
